@@ -2,7 +2,7 @@
 
 Creative technologist and full-stack developer: from film sets to code.
 
-I studied film and worked as Assistant DoP on a feature film. Now I write the software myself: 3D scenes, tools for video work and web products. I founded **[HANVERON](https://hanveron.com)** and build it solo. I work with AI coding agents.
+I studied film and worked as Assistant DoP on a feature film. Now I build the software: 3D scenes, tools for video work and web products. I founded **[HANVERON](https://hanveron.com)** and build it solo. I work with AI coding agents.
 
 İzmir, Türkiye · open to remote, hybrid or relocation
 
