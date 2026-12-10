@@ -30,6 +30,7 @@ I studied film and worked as Assistant DoP on a feature film. Now I build the so
 - **Languages** · TypeScript, JavaScript, Python, SQL
 - **Web** · Next.js, React, Node.js, Tailwind CSS, Prisma, Vitest
 - **Data and infra** · PostgreSQL, Docker, Vercel, Git
+- **Security** · Cloudflare Turnstile with honeypot and form-timing checks, nonce-based Content Security Policy, size limits on public endpoints
 - **AI** · Claude API (Anthropic SDK), LLM integration, Claude Code, Codex, Whisper
 
 #### Languages
