@@ -20,11 +20,11 @@ Film-school graduate who worked as Assistant DoP on a feature film; today I desi
 
 #### Stack
 
+- **3D and video** · Blender, three.js, DaVinci Resolve, Premiere Pro, After Effects, Photoshop, Lightroom
 - **Languages** · TypeScript, JavaScript, Python, SQL
 - **Web** · Next.js, React, Node.js, Tailwind CSS, Prisma, Vitest
 - **Data and infra** · PostgreSQL, Docker, Vercel, Git
 - **AI** · Claude API (Anthropic SDK), LLM integration, Claude Code, Codex, Whisper
-- **Video** · Premiere Pro, After Effects, DaVinci Resolve, Photoshop, Lightroom
 
 #### Languages
 
