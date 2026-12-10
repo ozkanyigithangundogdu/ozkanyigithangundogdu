@@ -1,7 +1,7 @@
 ### Yiğithan Gündoğdu
 
-Founder of **[HANVERON](https://hanveron.com)**, an operations platform for multi-branch cafés, restaurants and food retail that I build solo with AI coding agents.
-Film-school graduate and former Assistant DoP on a feature film; today I design and ship software products end to end.
+Creative technologist and full-stack developer. Founder of **[HANVERON](https://hanveron.com)**, an operations platform for multi-branch cafés, restaurants and food retail that I build solo with AI coding agents.
+Film-school graduate who worked as Assistant DoP on a feature film; today I design, build and ship software products end to end.
 
 İzmir, Türkiye · open to remote, hybrid or relocation
 
