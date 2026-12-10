@@ -9,26 +9,22 @@ Film-school graduate and former Assistant DoP on a feature film; today I design 
 
 #### What I'm building
 
-**HANVERON** · private repository
-Stock, recipe costing, POS, loyalty and food safety in one platform for multi-branch food businesses.
-Next.js 16 · React 19 · TypeScript · PostgreSQL + Prisma (100+ data models) · Vercel
-
-**Invoice reader** · part of HANVERON
-Turns purchase invoices (photo or PDF) into structured data with the Claude API and checks the lines against the printed totals.
+- **HANVERON** (private repository) · stock, recipe costing, POS, loyalty and food safety in one platform for multi-branch food businesses. Next.js 16, React 19, TypeScript, PostgreSQL + Prisma (100+ data models), Vercel.
+- **Invoice reader** (part of HANVERON) · turns purchase invoices (photo or PDF) into structured data with the Claude API and checks the lines against the printed totals.
 
 #### Tools I made for video work
 
-**Auto Jump Cutter** · finds silent parts by a dB threshold and exports a cut timeline (FCP7 XML) for Premiere Pro and DaVinci Resolve. Python · ffmpeg
-**Subtitle and text generator** · Whisper-based SRT subtitles, YouTube description and chapter suggestions. Python
-**Rolling credits generator** · credit rolls with an alpha channel (ProRes 4444). Python · Pillow · ffmpeg
+- **Auto Jump Cutter** · finds silent parts by a dB threshold and exports a cut timeline (FCP7 XML) for Premiere Pro and DaVinci Resolve. Python, ffmpeg.
+- **Subtitle and text generator** · Whisper-based SRT subtitles, YouTube description and chapter suggestions. Python.
+- **Rolling credits generator** · credit rolls with an alpha channel (ProRes 4444). Python, Pillow, ffmpeg.
 
 #### Stack
 
-**Languages** · TypeScript, JavaScript, Python, SQL
-**Web** · Next.js, React, Node.js, Tailwind CSS, Prisma, Vitest
-**Data and infra** · PostgreSQL, Docker, Vercel, Git
-**AI** · Claude API (Anthropic SDK), LLM integration, Claude Code, Codex, Whisper
-**Video** · Premiere Pro, After Effects, DaVinci Resolve, Photoshop, Lightroom
+- **Languages** · TypeScript, JavaScript, Python, SQL
+- **Web** · Next.js, React, Node.js, Tailwind CSS, Prisma, Vitest
+- **Data and infra** · PostgreSQL, Docker, Vercel, Git
+- **AI** · Claude API (Anthropic SDK), LLM integration, Claude Code, Codex, Whisper
+- **Video** · Premiere Pro, After Effects, DaVinci Resolve, Photoshop, Lightroom
 
 #### Languages
 
